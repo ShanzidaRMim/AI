@@ -1,0 +1,6 @@
+res://scenes/main/main.tscn
+res://scenes/bullets/enemy_bullet.tscn
+res://scenes/bullets/enemy_bomb.tscn
+res://scenes/sun/sun.tscn
+res://scenes/player/player.tscn
+res://scenes/level/level.tscn
